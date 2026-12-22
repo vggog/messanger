@@ -1,0 +1,15 @@
+**/target/
+**/node_modules/
+**/dist/
+**/.idea/
+**/*.iml
+**/.vscode/
+**/.DS_Store
+**/*.class
+**/*.log
+.env
+desktop/dist/
+mobile/.expo/
+mobile/dist/
+mobile/android/
+mobile/ios/

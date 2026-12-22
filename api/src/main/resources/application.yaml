@@ -1,0 +1,29 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: api
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/messenger_db}
+    username: ${SPRING_DATASOURCE_USERNAME:messenger}
+    password: ${SPRING_DATASOURCE_PASSWORD:messenger}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 15MB
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-me-to-a-very-long-secret-key-at-least-256-bits}
+  media:
+    storage-dir: ${MEDIA_STORAGE_DIR:./data/media}
+    max-voice-bytes: ${MEDIA_MAX_VOICE_BYTES:10485760}
